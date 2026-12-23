@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ru.wttool/etool",
+  "name": "io.github.papai322/etool-mcp",
   "title": "ETool Remote MCP",
   "description": "Remote MCP server for generating and editing images up to 8K, multimodal video up to 4K, music/TTS audio, 3D models, upscales, and prompts across 58+ AI models (Seedance 2.6, Nano Banana 3, Muse Video 2.0, Kling 4.0, Seed3D 3.0) with OAuth 2.1 and API-key auth.",
   "version": "1.3.0",
